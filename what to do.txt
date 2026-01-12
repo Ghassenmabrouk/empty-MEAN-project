@@ -1,0 +1,42 @@
+
+//for angular 
+
+npm install -g @angular/cli@17.3.12 
+
+ng new gestion-etudiants --standalone --routing --style=css
+
+
+ng version
+
+
+npm install
+
+
+ng serve
+
+//for backend 
+
+
+This creates a package.json.
+npm init -y
+
+npm install express cors
+
+npm install --save-dev nodemon
+
+//for project 
+
+ng new gestion-etudiants --routing --style=css
+
+
+ng g c home --standalone  // generate new components 
+exemple
+( ng g c home will creste home.component.html + home.component.css + home.component.ts )
+
+
+ng generate service service-name 
+(or u can make it short with )
+ng g s service-name
+
+
+
